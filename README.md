@@ -15,5 +15,5 @@ streamlit run dashboard.py
 Buka browser dan akses:
 ```
 http://localhost:8501
-https://submission-dashboard-bikesharing.streamlit.app/
+https://submission-dashboard-bikesharing-dicoding.streamlit.app/
 ```
